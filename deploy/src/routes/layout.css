@@ -1,2 +1,16 @@
+@import "@fontsource/kaisei-opti/400.css";
+@import "@fontsource/kaisei-opti/500.css";
+@import "@fontsource/kaisei-opti/700.css";
+@import '@twinkleplop/theme-github';
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+
+@theme {
+    --font-serif: "Kaisei Opti", ui-serfic, Georgia, serif;
+}
+
+@layer base {
+    html {
+        font-family: var(--font-serif);
+    }
+}

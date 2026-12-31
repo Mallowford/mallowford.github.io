@@ -1,0 +1,16 @@
+---
+title: 'Simple Test Blog'
+count: 0x1F
+draft: off
+template: blog
+published: 2026-10-02
+author: { name: Ryan Hoang, handle: ~ }
+tags:
+  - svelte
+  - markdown
+summary: >-
+  Two lines,
+  folded into one.
+---
+
+<p>This is Ryan Hoang, writing a simple test blog</p>
