@@ -10,15 +10,21 @@
         },
         {
             name: 'Blog', href: 'blog'
+        },
+        {
+            name: 'Projects', href: 'projects'
         }
     ]
 </script>
 
-<header>
+<header class="flex items-center justify-center bg-gray-600 text-white">
     <nav>
-    {#each links as link (link.name)}
-        <a href={resolve(link.href)}>{link.name}</a>
-    {/each}
-        
+        <ol class="list-none flex flex-wrap items-center gap-4">
+        {#each links as link (link.name)}
+            <li><a href={resolve(link.href)}>{link.name}</a></li>
+        {/each}
+        </ol>
     </nav>
 </header>
+<style>
+</style>
