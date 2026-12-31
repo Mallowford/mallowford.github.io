@@ -1,2 +1,2 @@
 <!-- https://mdsvex.pngwn.at -->
-<p>Blog</p>
+<h1>Blogs:</h1>
