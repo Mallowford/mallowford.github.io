@@ -1,0 +1,5 @@
+<h1>
+    <b>
+        Error 404: Page Not Found
+    </b>
+</h1>
