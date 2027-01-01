@@ -19,11 +19,11 @@
 
 <header class="flex items-center justify-center bg-gray-600 text-white">
     <nav>
-        <ol class="list-none flex flex-wrap items-center gap-4">
+        <ul class="list-none flex flex-wrap items-center gap-4">
         {#each links as link (link.name)}
             <li><a href={resolve(link.href)}>{link.name}</a></li>
         {/each}
-        </ol>
+        </ul>
     </nav>
 </header>
 <style>
